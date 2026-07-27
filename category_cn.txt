@@ -1,0 +1,101 @@
+id	name_en	name_zh
+1	rice	米饭
+2	eels on rice	鳗鱼饭
+3	pilaf	抓饭
+4	chicken-'n'-egg on rice	鸡肉蛋盖饭
+5	pork cutlet on rice	猪排饭
+6	beef curry	牛肉咖喱
+7	sushi	寿司
+8	chicken rice	鸡肉饭
+9	fried rice	炒饭
+10	tempura bowl	天妇罗盖饭
+11	bibimbap	石锅拌饭
+12	toast	吐司
+13	croissant	可颂
+14	roll bread	卷面包
+15	raisin bread	葡萄干面包
+16	chip butty	薯片三明治
+17	hamburger	汉堡
+18	pizza	披萨
+19	sandwiches	三明治
+20	udon noodle	乌冬面
+21	tempura udon	天妇罗乌冬面
+22	soba noodle	荞麦面
+23	ramen noodle	拉面
+24	beef noodle	牛肉面
+25	tensin noodle	天津面
+26	fried noodle	炒面
+27	spaghetti	意大利面
+28	Japanese-style pancake	日式煎饼
+29	takoyaki	章鱼烧
+30	gratin	焗烤料理
+31	sauteed vegetables	炒蔬菜
+32	croquette	可乐饼
+33	grilled eggplant	烤茄子
+34	sauteed spinach	炒菠菜
+35	vegetable tempura	蔬菜天妇罗
+36	miso soup	味噌汤
+37	potage	浓汤
+38	sausage	香肠
+39	oden	关东煮
+40	omelet	煎蛋卷
+41	ganmodoki	豆腐饼
+42	jiaozi	饺子
+43	stew	炖菜
+44	teriyaki grilled fish	照烧烤鱼
+45	fried fish	炸鱼
+46	grilled salmon	烤三文鱼
+47	salmon meuniere 	奶油煎三文鱼
+48	sashimi	刺身
+49	grilled pacific saury 	烤秋刀鱼
+50	sukiyaki	寿喜烧
+51	sweet and sour pork	糖醋里脊
+52	lightly roasted fish	清烤鱼
+53	steamed egg hotchpotch	蒸蛋羹
+54	tempura	天妇罗
+55	fried chicken	炸鸡
+56	sirloin cutlet 	西冷炸牛排
+57	nanbanzuke	南蛮渍鱼
+58	boiled fish	煮鱼
+59	seasoned beef with potatoes	土豆炖牛肉
+60	hambarg steak	汉堡牛排
+61	beef steak	牛排
+62	dried fish	干鱼
+63	ginger pork saute	姜烧猪肉
+64	spicy chili-flavored tofu	辣味豆腐
+65	yakitori	烤鸡串
+66	cabbage roll	卷心菜卷
+67	rolled omelet	玉子烧
+68	egg sunny-side up	煎蛋
+69	fermented soybeans	纳豆
+70	cold tofu	冷豆腐
+71	egg roll	蛋卷
+72	chilled noodle	冷面
+73	stir-fried beef and peppers	青椒炒牛肉
+74	simmered pork	炖猪肉
+75	boiled chicken and vegetables	鸡肉蔬菜炖菜
+76	sashimi bowl	生鱼片盖饭
+77	sushi bowl	寿司盖饭
+78	fish-shaped pancake with bean jam	鲷鱼烧
+79	shrimp with chill source	辣椒虾
+80	roast chicken	烤鸡
+81	steamed meat dumpling	蒸肉饺
+82	omelet with fried rice	蛋包饭
+83	cutlet curry	咖喱猪排
+84	spaghetti meat sauce	肉酱意大利面
+85	fried shrimp	炸虾
+86	potato salad	土豆沙拉
+87	green salad	蔬菜沙拉
+88	macaroni salad	通心粉沙拉
+89	Japanese tofu and vegetable chowder	日式豆腐蔬菜浓汤
+90	pork miso soup	味噌猪肉汤
+91	chinese soup	中式汤
+92	beef bowl	牛肉盖饭
+93	kinpira-style sauteed burdock	金平牛蒡
+94	rice ball	饭团
+95	pizza toast	披萨吐司
+96	dipping noodles	蘸面
+97	hot dog	热狗
+98	french fries	薯条
+99	mixed rice	什锦饭
+100	goya chanpuru	苦瓜炒豆腐
